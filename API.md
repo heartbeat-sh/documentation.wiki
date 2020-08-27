@@ -1,5 +1,3 @@
-# API
-
 The API is the primary way of using [heartbeat.sh](https://heartbeat.sh) after you've set up your server.
 
 Use `https://{your-subdomain}.heartbeat.sh/` as the base URL for all requests.

@@ -13,7 +13,9 @@ Use `https://{your-subdomain}.heartbeat.sh/` as the base URL for all requests.
   * `error`: `string` or `int`; optional
 
     The error timeout as an integer containing seconds or a string which can be parsed to seconds. Defaults to 5 times the warning timeout if not specified.
-* CURL Example: `curl -X POST 'https://example.heartbeat.sh/beat/example:docs?warning=1d2h3m4s&error=4d3h2m1s'`
+* CURL Example:
+
+  `curl -X POST 'https://example.heartbeat.sh/beat/example:docs?warning=1d2h3m4s&error=4d3h2m1s'`
 * Response Example:
   ```JSON
   {

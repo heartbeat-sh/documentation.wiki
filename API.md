@@ -4,6 +4,10 @@ Use `https://{your-subdomain}.heartbeat.sh/` as the base URL for all requests.
 
 ### Sending A Heartbeat
 
+Add or update a heartbeat specified by `{name}`.
+The name may contain alphanumeric characters, `-`, `_`, or `:`. Using `:` is a nice way to set up tags or namespaces for your heartbeats.
+For existing heartbeats, `warning` or `error` won't override the timeouts if left unspecified.
+
 * Endpoint: `beat/{name}`
 * Methods: `POST`, `PUT`
 * Query:
@@ -28,11 +32,8 @@ Use `https://{your-subdomain}.heartbeat.sh/` as the base URL for all requests.
   }
   ```
 
-Add or update a heartbeat specified by `{name}`.
-The name may contain alphanumeric characters, `-`, `_`, or `:`. Using `:` is a nice way to set up tags or namespaces for your heartbeats.
-For existing heartbeats, `warning` or `error` won't override the timeouts if left unspecified.
-
 ### Getting Heartbeats
+Download all your heartbeats in a format that is easy for programs to understand.
 
 * Endpoint: `heartbeats/{type}`
 * Methods: `GET`
@@ -75,5 +76,5 @@ For existing heartbeats, `warning` or `error` won't override the timeouts if lef
   example:docs                     OK      2020-09-01 00:00:02 UTC 10h37m44s    26h3m4s      4d3h2m1s    
   example:js                       OK      2020-08-31 10:47:03 UTC 23h50m43s    26h0m0s      2d0s  
   ```
-Download all your heartbeats
+
 

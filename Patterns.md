@@ -2,7 +2,7 @@
 ## Scheduled Tasks
 In many systems there are some things that must happen on a schedule. Let's say you want to poll an external API every 5 minutes for important data. If your poll failed for some reason, it would be better if you knew.
 
-In JavaScript (and using our JS client library), you can write something along these lines:
+Here is an example of some JavaScript that does exactly that:
 ```js
 const axios = require('axios')
 const heartbeatsh = require('heartbeat-sh')

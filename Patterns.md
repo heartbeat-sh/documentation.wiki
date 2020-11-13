@@ -1,5 +1,5 @@
 # Patterns
-## Daily Scripts
+## Regular Tasks
 Coming Soon!
 ## Daily Checks
 Coming Soon!
